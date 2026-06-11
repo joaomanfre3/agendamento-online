@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  /* Tema clean "premium" com acento teal — confiança pra clínica/salão */
+  --color-ink: #102a30;
+  --color-accent: #0e7490; /* teal/cyan-700 */
+  --color-paper: #f3f8f9;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  min-height: 100dvh;
+  color: var(--color-ink);
+  background:
+    radial-gradient(70% 40% at 50% -5%, #d4ecf0 0%, transparent 60%),
+    var(--color-paper);
+  background-attachment: fixed;
+}
+
+::selection {
+  background: #a5e6ef;
+  color: #102a30;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
